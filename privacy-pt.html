@@ -169,7 +169,7 @@
 
 <p><a href="privacy.html">Versione italiana</a> · <a href="privacy-en.html">English version</a></p>
 <h1 id="politica-de-privacidade">Política de privacidade — Матрёшка Мариса</h1>
-<p><em>Última atualização: 16 de novembro de 2026</em></p>
+<p><em>Última atualização: 28 de novembro de 2026</em></p>
 <p>Esta política explica quais dados o app <strong>Матрёшка Мариса</strong> («o app») coleta, como eles são usados e com quem são compartilhados. É uma tradução da versão italiana; em caso de divergência, prevalece a versão italiana.</p>
 <h2 id="dados-salvos">1. Dados salvos pelo app</h2>
 <p>O app salva os seguintes dados gerados pelo seu uso <strong>somente no seu dispositivo</strong> (nunca em um servidor do app):</p>
@@ -183,17 +183,19 @@
 <p>Única exceção: se você escolher participar do desafio semanal opcional, seus pontos da semana, seu país e seu apelido são enviados ao nosso servidor, como descrito na seção 3 (“Comunidade e desafio semanal”).</p>
 <h2 id="assinatura-e-compras">2. Assinatura e compras</h2>
 <p>Os níveis B1–C2 exigem uma assinatura (anual, ou uma compra única «vitalícia»), gerenciada pelo RevenueCat, que usa o sistema de pagamento da sua conta Apple ou Google: o app não lida diretamente com os dados do seu cartão. O RevenueCat recebe um identificador anônimo ligado à sua compra para verificar se a assinatura está ativa; esses dados são usados apenas para liberar o conteúdo, não para fins publicitários. Você pode ler a política de privacidade do RevenueCat em revenuecat.com.</p>
-<h2 id="servicos-de-terceiros">3. Serviços de terceiros que você pode ativar</h2>
-<p>Somente se você os ativar expressamente nas Configurações, o app integra os seguintes serviços de terceiros:</p>
+<h2 id="servicos-de-terceiros">3. Serviços externos e recursos on-line</h2>
+<p>O app usa os seguintes serviços e recursos on-line; para cada um é indicado se começa sozinho ou somente se você o ativar.</p>
 <h3 id="voz-nativa">Voz nativa incluída na assinatura</h3>
 <p>Se você tiver uma assinatura ativa e ativar esta opção, o texto a ser falado é enviado do seu dispositivo para o servidor do app, que o encaminha a um serviço externo de síntese de voz (ElevenLabs, elevenlabs.io, ou Google Cloud Text-to-Speech, cloud.google.com) usando uma chave gerenciada pelo próprio app: você não precisa fornecer nada. É enviado apenas o texto do exercício atual, sem dados pessoais. Para limitar o custo do serviço, o servidor pode registrar, para cada usuário, o uso mensal da voz (quantidade de texto sintetizado) associado ao identificador anônimo do RevenueCat da sua compra; não são registrados nome, e-mail ou outros dados pessoais, nem o seu progresso. Frases já sintetizadas podem ser guardadas no servidor e reutilizadas para outros usuários.</p>
 <h3 id="voz-gratuita">Voz natural gratuita (níveis A1 e A2)</h3>
-<p>Mesmo sem assinatura, nas frases já preparadas o app pode reproduzir uma voz russa natural: o seu dispositivo envia ao servidor do app apenas o texto da frase que você quer ouvir (possivelmente junto com um identificador anônimo do app), e o servidor devolve o áudio já salvo. Nesse caso o texto não é repassado a nenhum serviço externo de síntese de voz e não são enviados nome, e-mail nem outros dados pessoais. Se a frase não estiver disponível, o app usa a voz do seu dispositivo.</p>
+<p>Este recurso fica ativo sem que você precise ativá-lo. Mesmo sem assinatura, nas frases já preparadas o app pode reproduzir uma voz russa natural: o seu dispositivo envia ao servidor do app apenas o texto da frase que você quer ouvir (possivelmente junto com um identificador anônimo do app), e o servidor devolve o áudio já salvo. Nesse caso o texto não é repassado a nenhum serviço externo de síntese de voz e não são enviados nome, e-mail nem outros dados pessoais. Se a frase não estiver disponível, o app usa a voz do seu dispositivo.</p>
 <h3 id="chave-propria">Voz premium com a sua própria chave (alternativa)</h3>
 <p>Se você preferir não assinar, mas quiser uma voz natural, pode inserir a sua própria chave de API pessoal da ElevenLabs: nesse caso, o texto a ser falado é enviado do seu dispositivo para o servidor do app, que o encaminha à ElevenLabs com a sua chave (a ElevenLabs não pode ser chamada diretamente de um navegador). O servidor nunca salva nem registra a sua chave: ele a usa apenas para aquela solicitação e a descarta logo em seguida. A chave, porém, fica salva no seu dispositivo, de forma legível para qualquer pessoa com acesso físico ao dispositivo ou ao navegador: não é um lugar seguro para segredos sensíveis. O uso desse serviço é regido pela política de privacidade da ElevenLabs, disponível em elevenlabs.io.</p>
 <h3 id="conteudo-ia">Conteúdo gerado com inteligência artificial</h3>
-<p>A geração de novos pacotes de exercícios (um recurso reservado aos assinantes) usa um modelo de linguagem (Claude, da Anthropic) por meio do servidor do app, que gerencia a sua própria chave sem compartilhá-la com você. Os seus dados pessoais (nome, e-mail etc., que o app de qualquer forma não pede) nunca são incluídos nessas solicitações: apenas o texto necessário para gerar o exercício.</p>
-<p>As correções e explicações que você pede pelos botões correspondentes (por exemplo “💡 Por que está errado?”) também passam pelo mesmo servidor e pelo mesmo modelo: são enviados apenas o texto do exercício e a sua resposta, nunca dados pessoais.</p>
+<p>A geração de novos pacotes de exercícios (um recurso reservado aos assinantes) usa um modelo de linguagem (Claude, da Anthropic) por meio do servidor do app, que gerencia a sua própria chave sem compartilhá-la com você. Os seus dados pessoais (nome, e-mail etc., que o app de qualquer forma não pede) nunca são incluídos nessas solicitações: apenas o texto necessário para gerar o exercício. Ela só começa quando você a pede.</p>
+<p>As correções e explicações que você pede pelos botões correspondentes (por exemplo “💡 Por que está errado?”) também passam pelo mesmo servidor e pelo mesmo modelo: são enviados apenas o texto do exercício e a sua resposta, nunca dados pessoais. Na “Escrita cronometrada”, quando o tempo acaba, o texto é enviado para correção mesmo que você não toque em nada.</p>
+<h3 id="caratteri">Fontes</h3>
+<p>O site e as versões atuais do app carregam as fontes do Google Fonts, que recebe o seu endereço IP. O carregamento começa sozinho.</p>
 <h3 id="comunidade-desafio-semanal">Comunidade e desafio semanal (opcional)</h3>
 <p>Se você escolher participar do desafio semanal, o app envia ao nosso servidor apenas:</p>
 <ul>
